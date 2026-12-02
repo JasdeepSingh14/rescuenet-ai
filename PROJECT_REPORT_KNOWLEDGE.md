@@ -1277,9 +1277,9 @@ The repository contains additional technical documents:
 ## 32. Project Links
 
 - **GitHub:** https://github.com/JasdeepSingh14/rescuenet-ai
-- **Frontend:** https://rescuenet-frontend-yq8j.onrender.com
-- **Backend:** https://rescuenet-backend-v9b1.onrender.com
-- **API docs:** https://rescuenet-backend-v9b1.onrender.com/docs
+- **Frontend:** https://rescuenet-frontend-n35n.onrender.com
+- **Backend:** https://rescuenet-backend-hq5f.onrender.com
+- **API docs:** https://rescuenet-backend-hq5f.onrender.com/docs
 
 ---
 

@@ -18,9 +18,9 @@
 
 ## Live Application
 
-- **Frontend Command Dashboard:** [rescuenet-frontend-yq8j.onrender.com](https://rescuenet-frontend-yq8j.onrender.com)
-- **Backend REST API:** [rescuenet-backend-v9b1.onrender.com](https://rescuenet-backend-v9b1.onrender.com)
-- **Interactive API documentation:** `https://rescuenet-backend-v9b1.onrender.com/docs`
+- **Frontend Command Dashboard:** [rescuenet-frontend-n35n.onrender.com](https://rescuenet-frontend-n35n.onrender.com)
+- **Backend REST API:** [rescuenet-backend-hq5f.onrender.com](https://rescuenet-backend-hq5f.onrender.com)
+- **Interactive API documentation:** `https://rescuenet-backend-hq5f.onrender.com/docs`
 
 > The API exposes OpenAPI/Swagger documentation at `/docs` and a service health endpoint at `/health`.
 
